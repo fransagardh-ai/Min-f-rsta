@@ -1,0 +1,103 @@
+html{
+	scroll-behavior: smooth;
+}
+body {
+	text-align: center;
+	margin: 0px;
+	padding: 0px;
+	image-rendering
+	background-repeat: no-repeat; 
+  background-size: cover;
+  background-position: center;
+  transition: background-image 1s ease-in-out;
+	animation: bytBakgrund 10s infinite;
+}
+@keyframes bytBakgrund {
+  0%, 100% {
+    background-image: url(dodpervintagestory.jpg);
+  }
+  50% {
+    background-image: url(snovintagestory.jpg);
+  }
+}
+header {
+	background-image: url(brun.png);
+	font-family: "Germania One", cursive;
+	font-size: 30px;
+	color: darkgreen;
+	padding: 30px;
+}
+.box1 {
+	background-color: darkgreen;
+	padding: 30px;
+	margin: 0px;
+	text-decoration: none;
+	top: 0px;
+	position: sticky;
+	text-align: right;
+	filter: opacity(50%);
+}
+a.box1 {
+	color:yellow ;
+	border-radius: 10px;
+	text-decoration: none;
+	background-color: #34A0A4;
+	padding: 5px;
+}
+a.box1:hover {
+	border-radius: 5px;
+	text-decoration: none;
+	font-size: 20px;
+	color: red;
+}
+.box1 img{
+	width: 47px;
+	text-align: left;
+	position: fixed;
+	left: 10px;
+	top: 10px;
+	}
+.box2 {
+	background-color:darkgreen;
+	margin: 100px 230px;
+	padding: 100px 200px;
+	color: lightgreen;
+	font-size: 10px;
+	font-family: "Germania One", cursive;
+}
+.box3 {
+	margin: 20px 230px;
+	padding: 100px 100px;
+	color: lightgreen;
+	background-color: darkgreen;
+	font-size: 15px;
+}
+.box4 {
+	margin: 20px 230px;
+	padding: 100px 100px;
+	color: lightgreen;
+	background-color: darkgreen;
+	font-size: 20px;
+}
+#box5 {
+	font-size: 20px;
+	margin: 10px 230px;
+	padding: 100px 100px;
+	color: lightgreen;
+	background-color: darkgreen;
+	column-count: 2;
+	column-rule: 8px double lightgreen;
+}
+.box6	{
+	font-size: 32px;
+	margin: 40px 230px;
+	padding: 100px 100px;
+	color: lightgreen;
+	background-color: darkgreen;
+}
+#footer {
+	padding: 50px;
+	background-color: darkgreen;
+	color:lightgreen;
+	font-size: 30px;
+}
